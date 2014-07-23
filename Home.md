@@ -4,5 +4,6 @@ Welcome to the XdmfWriter wiki!
 
 ## Supported environment variables
 
+* **XDMFWRITER_ALIGNMENT** Sets the alignment for HDF5 objects. (default: 1 (no alignment))
 * **XDMFWRITER_ELEMENT_CHUNK_SIZE** Controls how many elements are stored in a single chunk. Set it to 0 to include all elements in one chunk. (default: 0)
 * **XDMFWRITER_TIME_CHUNK_SIZE** Controls how many time steps are stored in a single chunk. (default: 1)
